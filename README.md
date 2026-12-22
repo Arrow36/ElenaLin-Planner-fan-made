@@ -1,6 +1,6 @@
 # 2027 计划本（粉丝自制）
 
-[打开在线配色工具](https://arrow36.github.io/ElenaLin-Planner-fan-made/) · [下载离线网页](https://github.com/Arrow36/ElenaLin-Planner-fan-made/raw/refs/heads/main/index.html)
+[打开在线配色工具](https://planner.arrow36.com/) · [Cloudflare Pages 直达](https://elenalin-planner.pages.dev/) · [GitHub Pages 备用入口](https://arrow36.github.io/ElenaLin-Planner-fan-made/) · [下载离线网页](https://github.com/Arrow36/ElenaLin-Planner-fan-made/raw/refs/heads/main/index.html)
 
 这份计划本由粉丝基于 **ElenaLin 青青的 2026 年计划本**填写和调整。年历、月历和回忆记录已按 2027 年的日期重新编排，周计划沿用原版的空白日期栏。这是粉丝自制项目，并非青青发布的官方版本。
 
