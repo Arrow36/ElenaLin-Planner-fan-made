@@ -84,7 +84,7 @@ body.reading #expand{color:#6042a6;background:#eee9fa}
  header{height:64px;min-height:0;padding:0 16px;gap:14px;flex-wrap:nowrap}#status{display:none}
  main{grid-template-columns:clamp(274px,29vw,314px) minmax(0,1fr)}
  .tools{padding:10px 12px 0;gap:8px;flex-wrap:nowrap}.tools #pages{width:128px}.tools .edition{width:168px}
- .tools .end{margin-right:auto}#num{display:none}aside{padding:14px}.tools #expand{width:44px}
+ .tools .end{margin-right:auto}#num{display:none}aside{padding:14px}.tools #expand{min-width:44px;white-space:nowrap}
  footer{--card:100px;padding:5px 12px}
 }
 @media(max-width:960px),(max-height:500px){
@@ -164,6 +164,10 @@ body.reading #expand{color:#6042a6;background:#eee9fa}
 }
 @media(min-width:921px) and (max-width:1180px){.tools #pages{width:117px}}
 @media(hover:none){button:hover{background:transparent}button:active{background:#eee8fe}}
+#quickPages,#expand{white-space:nowrap}
+@media(max-width:370px){#quickPages,#expand{min-width:0;padding-inline:6px}#zoomBar button{min-width:35px}#zoomBar #percent{min-width:44px}}
+@media(min-width:921px) and (orientation:landscape) and (min-height:501px){#expand{width:44px}}
+@media(min-width:660px) and (orientation:portrait){#quickPages,#expand{min-width:106px}}
 </style>
 <header><div class="logo"><div class="mark" id="flower"></div><div class="brandTitle">2027计划本（粉丝自制）<small>基于青青2026计划本制作</small></div></div><nav aria-label="青青的主页"><b>青青</b><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@ElenaLin/videos">YouTube</a><a target="_blank" rel="noopener noreferrer" href="https://space.bilibili.com/5128788">Bilibili</a><a target="_blank" rel="noopener noreferrer" href="https://www.xiaohongshu.com/user/profile/5a99b3064eacab11e034abc1">小红书</a></nav><div class="end"><span class="muted" id="status">仅在本机处理 · 37 页</span><button id="download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>导出 PDF</button></div></header>
 <main><aside><div class="modes"><button id="original" aria-pressed="true">青青原版</button><button id="advanced" aria-pressed="false">高级自定义</button></div>
